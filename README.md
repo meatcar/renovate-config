@@ -9,7 +9,7 @@ Shared [Renovate](https://docs.renovatebot.com/) presets.
 }
 ```
 
-`default.json`: `config:best-practices`, weekly schedule, 7-day dependency cooldown, vulnerability alerts, and `flake.lock` updates. It does not enable automerge.
+`default.json`: `config:best-practices`, weekly schedule, 7-day dependency cooldown, vulnerability alerts, and `flake.lock` updates. Lock file maintenance runs daily at 12:00-15:59 UTC, after nix-templates bumps its lock, with one PR per manager (for example "lock file maintenance (nix)" and "(bun)"). It does not enable automerge.
 
 ## Opt-in automerge
 
