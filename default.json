@@ -19,7 +19,9 @@
   "packageRules": [
     {
       "matchPackageNames": ["meatcar/**"],
-      "schedule": ["* * * * *"]
+      "schedule": ["* * * * *"],
+      // NOTE: our own releases, such as nix-templates' setup-nix tag, need no cooldown.
+      "minimumReleaseAge": null
     },
     {
       // NOTE: the nix manager cannot rewrite the channel in flake.nix; bump channels by hand.

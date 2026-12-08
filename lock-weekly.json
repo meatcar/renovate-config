@@ -1,0 +1,7 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "description": "Opt-in weekly lock file maintenance, for repos where each lock PR costs many CI minutes.",
+  "lockFileMaintenance": {
+    "schedule": ["* 12-15 * * 1"]
+  }
+}

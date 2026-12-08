@@ -9,7 +9,11 @@ Shared [Renovate](https://docs.renovatebot.com/) presets.
 }
 ```
 
-`default.json`: `config:best-practices`, weekly schedule, 7-day dependency cooldown, vulnerability alerts, and `flake.lock` updates. Lock file maintenance runs daily at 12:00-15:59 UTC, after nix-templates bumps its lock, with one PR per manager (for example "lock file maintenance (nix)" and "(bun)"). It does not enable automerge.
+`default.json`: `config:best-practices`, weekly schedule, 7-day dependency cooldown, vulnerability alerts, and `flake.lock` updates. Lock file maintenance runs daily at 12:00-15:59 UTC, after nix-templates bumps its lock, with one PR per manager (for example "lock file maintenance (nix)" and "(bun)"). It does not enable automerge. `meatcar/**` dependencies skip the cooldown.
+
+## Opt-in weekly lock file maintenance
+
+Add `github>meatcar/renovate-config:lock-weekly` after the default preset to run lock file maintenance on Mondays 12:00-15:59 UTC instead of daily. Use it where each lock PR costs many CI minutes.
 
 ## Opt-in automerge
 
